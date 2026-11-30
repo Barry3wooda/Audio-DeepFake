@@ -1,0 +1,8 @@
+name: thesis
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - montreal-forced-aligner
+  - ipykernel
+prefix: /Users/barry3wooda/miniconda3/envs/thesis

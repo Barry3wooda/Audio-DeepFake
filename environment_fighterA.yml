@@ -1,0 +1,7 @@
+name: fighterA
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - ffmpeg
+prefix: /Users/barry3wooda/miniconda3/envs/fighterA
